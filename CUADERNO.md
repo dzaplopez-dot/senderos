@@ -27,5 +27,6 @@ Los commits por nivel son un registro retrospectivo sobre la app terminada: el p
 
 ## Material de presentación
 
+- Plantilla de seguimiento (XP, roles, rango y casillas de las 88 sesiones): [SEGUIMIENTO.md](SEGUIMIENTO.md).
 - Guion de 5 minutos y autoevaluación SOLO: [ENTREGA.md](ENTREGA.md).
 - Capturas: [evidencia/](evidencia/).

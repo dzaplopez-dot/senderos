@@ -25,7 +25,7 @@ npm run serve:static  # build estático con respaldo a index.html, http://localh
 | Errores TS provocados | `TS2322` y `TS2741` copiados de `npm run build` en `CUADERNO.md` |
 | Render real en Chrome headless | Inicio, detalle con refugios HTTP y página 404 verificados en el DOM |
 
-Capturas en `evidencia/`: `inicio.png`, `lista.png`, `detalle.png`, `fotos.png`, `refugios.png`, `contacto.png`, `404.png`. Cuaderno completo de las 88 sesiones en [CUADERNO.md](CUADERNO.md).
+Capturas en `evidencia/`: `inicio.png`, `lista.png`, `detalle.png`, `fotos.png`, `refugios.png`, `contacto.png`, `404.png`. Cuaderno completo de las 88 sesiones en [CUADERNO.md](CUADERNO.md) y plantilla de seguimiento en [SEGUIMIENTO.md](SEGUIMIENTO.md).
 
 ## Tabla de tamaños (`ng build`)
 
