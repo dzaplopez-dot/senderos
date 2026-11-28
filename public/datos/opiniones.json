@@ -1,0 +1,23 @@
+[
+  {
+    "id": "op-1",
+    "senderoId": "laguna-condor",
+    "autor": "Tomás",
+    "estrellas": 5,
+    "texto": "La laguna vale cada paso de la subida."
+  },
+  {
+    "id": "op-2",
+    "senderoId": "laguna-condor",
+    "autor": "Ana",
+    "estrellas": 4,
+    "texto": "Muy bien señalizado, lleva agua."
+  },
+  {
+    "id": "op-3",
+    "senderoId": "canon-viento",
+    "autor": "Lucía",
+    "estrellas": 5,
+    "texto": "Sombra todo el camino, perfecto en verano."
+  }
+]

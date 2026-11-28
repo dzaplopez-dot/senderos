@@ -1,0 +1,22 @@
+<header>
+  <a class="marca" routerLink="/">Senderos</a>
+  <nav>
+    <a routerLink="/" routerLinkActive="activo" [routerLinkActiveOptions]="{ exact: true }">Inicio</a>
+    <a routerLink="/senderos" routerLinkActive="activo">Senderos</a>
+    <a routerLink="/refugios" routerLinkActive="activo">Refugios</a>
+    <a routerLink="/guia" routerLinkActive="activo">Guía</a>
+    <a routerLink="/contacto" routerLinkActive="activo">Contacto</a>
+    <a routerLink="/favoritos" routerLinkActive="activo">Favoritos ({{ favoritos.cantidad() }})</a>
+    @if (sesion.autenticado()) {
+      <button type="button" (click)="sesion.salir()">Salir</button>
+    } @else {
+      <a routerLink="/login" routerLinkActive="activo">Entrar</a>
+    }
+  </nav>
+</header>
+
+<main>
+  <router-outlet />
+</main>
+
+<footer>{{ club() }} · {{ anio() }}</footer>
